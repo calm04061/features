@@ -30,7 +30,8 @@
         "open",
         "oracle",
         "tem",
-        "amzn"
+        "amzn",
+        "graalce"
       ],
       "default": "ms",
       "description": "Select or enter a JDK distribution"
